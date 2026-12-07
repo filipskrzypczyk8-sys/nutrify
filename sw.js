@@ -1,7 +1,7 @@
 // Service worker: aplikacja działa offline. Po zmianie plików podnieś numer wersji.
 const VERSION = 'nutrify-v1.0.0';
-const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/foods.js', 'js/ean.js', 'manifest.webmanifest',
-  'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
+const SHELL = ['./', 'index.html', 'app.css', 'app.js', 'foods.js', 'ean.js', 'manifest.webmanifest',
+  'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 const RUNTIME = 'nutrify-runtime';
 
 self.addEventListener('install', e => {
